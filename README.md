@@ -15,9 +15,7 @@
 <!--START_SECTION:waka-->
 
 ```txt
-Vue          37 mins               █████████████████████▒░░░   85.20 %
-JavaScript   5 mins                ███▒░░░░░░░░░░░░░░░░░░░░░   12.68 %
-Bash         0 secs                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.12 %
+No activity tracked
 ```
 
 <!--END_SECTION:waka-->
